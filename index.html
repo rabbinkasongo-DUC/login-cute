@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuristic Cute Lamp Login</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
+</head>
+<body class="dark-mode"> 
+    <div class="page-wrapper">
+        <!-- Section Gauche : Le Lampadaire -->
+        <div class="lamp-section" id="lampSection">
+            <svg class="lamp-floor" viewBox="0 0 100 200" onclick="pullCord()">
+                <rect x="48" y="100" width="4" height="100" fill="#444" rx="2" />
+                <ellipse cx="50" cy="200" rx="25" ry="7" fill="#222" />
+                <path class="lamp_shade" d="M20 100 L80 100 L70 50 L30 50 Z" />
+                
+                <g class="lamp-sparks">
+                    <circle class="spark" cx="40" cy="70" r="0.8" fill="white" />
+                    <circle class="spark" cx="60" cy="80" r="0.8" fill="white" />
+                    <circle class="spark" cx="50" cy="60" r="0.8" fill="white" />
+                </g>
+
+                <g class="cord-group" id="cordGroup">
+                    <line class="cord" x1="50" y1="100" x2="50" y2="155" stroke="#888" stroke-width="2" />
+                    <circle cx="50" cy="155" r="5" fill="#555" />
+                </g>
+                <g id="lampEyes">
+                    <circle cx="42" cy="75" r="2" fill="#000" />
+                    <circle cx="58" cy="75" r="2" fill="#000" />
+                </g>
+                <path class="lamp_tongue" d="M47 83 Q50 88 53 83" fill="#ff7675" />
+            </svg>
+        </div>
+
+        <!-- Section Droite : Formulaire -->
+        <div class="login-section">
+            <form class="login-form" id="loginForm" onsubmit="return false;">
+                <h2>Accès Système</h2>
+                <div class="input-container">
+                    <input type="email" placeholder="Identifiant" required>
+                </div>
+                <div class="input-container">
+                    <input type="password" placeholder="Clé de sécurité" required>
+                </div>
+                <button type="submit" class="login-btn">Initialiser</button>
+                <div class="form-footer">
+                    <a href="#" class="forgot-link">Récupérer l'accès ?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
